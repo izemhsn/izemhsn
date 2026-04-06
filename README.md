@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Hello there 👋 I'm El Houssaine izem, a passionate and innovative frontend and mobile developer based in Morocco with 3 years of experience. 💻 Currently, I'm immersed in the world of Vue.js and JavaScript, crafting seamless, and responsive digital experiences. My focus extends to creating visually appealing, and functional websites that not only meet but exceed user expectations. 🚀 Alongside, I explore mobile app development with Flutter and React Native, adding versatility to my skill set. 🌐
+Hello there 👋 I'm El Houssaine izem, a passionate and innovative frontend and mobile developer based in Morocco with 5 years of experience. Currently, I'm immersed in the world of Vue.js and JavaScript, crafting seamless, and responsive digital experiences. My focus extends to creating visually appealing, and functional websites that not only meet but exceed user expectations. Alongside, I explore mobile app development with Flutter and React Native, adding versatility to my skill set.
 
 <!--
 📱 Let's connect and collaborate to bring ideas to life! 🌐
