@@ -1,5 +1,4 @@
-Hey, I'm El Houssaine Izem 👋 — a frontend and mobile developer from Morocco with 5 years of experience.
-I work mostly with JavaScript, building interfaces that feel good to use. On the mobile side, I build with Flutter and React Native.
+Hey, I'm El Houssaine Izem 👋 — a frontend and mobile developer with 5 years of experience, based in Morocco. Specialized in building responsive web interfaces and cross-platform mobile apps using JavaScript, Vue.js, React Native, and Flutter. Focused on clean code and fast user experiences.
 
 📱 Let's connect and collaborate to bring your ideas to life and elevate your digital presence!
 
