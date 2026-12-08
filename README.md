@@ -1,24 +1,25 @@
-Hey, I'm El Houssaine Izem 👋 — a frontend and mobile developer with 5 years of experience, based in Morocco. Specialized in building responsive web interfaces and cross-platform mobile apps using JavaScript, Vue.js, React Native, and Flutter. Focused on clean code and fast user experiences.
+# Hi, I'm El Houssaine Izem 👋
 
-📱 Let's connect and collaborate to bring your ideas to life and elevate your digital presence!
+Full-stack web and mobile developer based in Fez, Morocco. For nearly 6 years I built point-of-sale software at **3POS**, a German B2B platform used by 1,200+ restaurants, shops, hotels and event venues. My work there covered kitchen displays, self-service kiosks, an admin portal, the web POS and 5 iOS/Android apps.
 
-You can reach me at my [LinkedIn](https://www.linkedin.com/in/izemhsn/).
+🟢 **Open to full-time or part-time roles**, remote or with relocation.
 
-#### ⚡ Languages & Technologies
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white)
-![Vuejs](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![NuxtJS](https://img.shields.io/badge/-Nuxt.js-00DC82?style=flat-square&logo=nuxt&logoColor=white)
-![Nodejs](https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&logo=Node.js&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7C33FB?style=flat-square&logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+## What I built at 3POS
 
-![React](https://img.shields.io/badge/-ReactNative-61DAFB?style=flat-square&logo=react&logoColor=white)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+- **Kitchen & Pickup Monitors**: real-time Vue.js apps that stream live orders over WebSockets. I led the Vue 2 → Vue 3 migration, which made rendering 30% faster.
+- **Admin portal**: I was the main developer of this Nuxt app (Vite, Tailwind CSS, VeeValidate, Zod) for orders, invoices, subscriptions, users and analytics.
+- **Self-service kiosk & QR table ordering**: together they handled 40% of orders.
+- **5 mobile apps** in React Native and Flutter, released on the App Store and Google Play. One of them, Event Scanner, cut entry wait times by 50%.
 
-![Wordpress](https://img.shields.io/badge/-Wordpress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+> That code is closed-source. Screenshots and live demos are on **[izemhsn.com](https://izemhsn.com)**.
 
-![Git](https://img.shields.io/badge/-Git-E85732?style=flat-square&logo=git&logoColor=white)
-![Github](https://img.shields.io/badge/-Github-181717?style=flat-square&logo=github&logoColor=white)
-![Gitlab](https://img.shields.io/badge/-Gitlab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+## Stack
+
+- **Frontend:** TypeScript · Vue 2/3 · Nuxt · Pinia · Tailwind CSS
+- **Backend:** Node.js · Express · PostgreSQL · WebSockets
+- **Mobile:** React Native · Flutter
+- **Tooling:** Docker · CI/CD (GitHub Actions) · Vitest
+
+## Contact
+
+📫 [izem.hsn@gmail.com](mailto:izem.hsn@gmail.com) · 🌐 [izemhsn.com](https://izemhsn.com) · 💼 [linkedin.com/in/izemhsn](https://www.linkedin.com/in/izemhsn)
