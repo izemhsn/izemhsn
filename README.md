@@ -16,10 +16,11 @@ Full-stack web and mobile developer based in Fez, Morocco. For nearly 6 years I 
 
 ## Stack
 
-- **Frontend:** TypeScript · Vue 2/3 · Nuxt · Pinia · Tailwind CSS
-- **Backend:** Node.js · Express · PostgreSQL · WebSockets
+- **Languages:** TypeScript · JavaScript
+- **Frontend:** Vue 2/3 · Nuxt · Pinia · Vuex · Vuetify · Tailwind CSS · Vite
+- **Backend:** Node.js · Express · REST APIs · WebSockets · PostgreSQL · Drizzle ORM
 - **Mobile:** React Native · Flutter
-- **Tooling:** Docker · CI/CD (GitHub Actions) · Vitest
+- **Tooling:** Docker · CI/CD (GitHub Actions, GitLab CI) · Vitest
 
 ## Contact
 
