@@ -2,7 +2,7 @@
 
 Full-stack web and mobile developer based in Fez, Morocco. For nearly 6 years I built point-of-sale software at **3POS**, a German B2B platform used by 1,200+ restaurants, shops, hotels and event venues. My work there covered kitchen displays, self-service kiosks, online ordering platforms, an admin portal, the web POS and 5 iOS/Android apps.
 
-🟢 **Open to full-time or part-time roles**, remote or with relocation.
+🟢 **Open to full-time, part-time, contract or freelance work**, remote or with relocation.
 
 ## What I built at 3POS
 
